@@ -1,0 +1,4 @@
+target/
+.DS_Store
+*.log
+.goober-report.json
